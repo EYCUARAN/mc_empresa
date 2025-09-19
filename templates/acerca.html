@@ -1,0 +1,87 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div class="about-container">
+    <h2>Acerca de MC Empresa</h2>
+    
+    <div class="about-section">
+        <h3>Nuestra Historia</h3>
+        <p>MC Empresa fue fundada en 2010 con la visión de proporcionar soluciones innovadoras 
+           en la gestión empresarial. A lo largo de los años, hemos crecido y evolucionado 
+           para adaptarnos a las necesidades del mercado moderno.</p>
+    </div>
+
+    <div class="about-section">
+        <h3>Misión</h3>
+        <p>Proporcionar herramientas de gestión eficientes que permitan a las empresas 
+           optimizar sus procesos, aumentar su productividad y mejorar su rentabilidad.</p>
+    </div>
+
+    <div class="about-section">
+        <h3>Visión</h3>
+        <p>Ser la empresa líder en soluciones de gestión empresarial, reconocida por 
+           nuestra innovación, calidad y compromiso con el éxito de nuestros clientes.</p>
+    </div>
+
+    <div class="about-section">
+        <h3>Valores</h3>
+        <ul>
+            <li><strong>Innovación:</strong> Siempre buscamos nuevas formas de mejorar.</li>
+            <li><strong>Calidad:</strong> Nos comprometemos con la excelencia en todo lo que hacemos.</li>
+            <li><strong>Integridad:</strong> Actuamos con honestidad y transparencia.</li>
+            <li><strong>Compromiso:</strong> Estamos dedicados al éxito de nuestros clientes.</li>
+        </ul>
+    </div>
+
+    <div class="about-section">
+        <h3>Nuestro Equipo</h3>
+        <p>Contamos con un equipo de profesionales altamente capacitados y comprometidos 
+           con brindar el mejor servicio y soporte a nuestros clientes.</p>
+    </div>
+</div>
+
+<style>
+.about-container {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.about-section {
+    margin-bottom: 2rem;
+    padding: 1.5rem;
+    background: white;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.about-section h3 {
+    color: #2c3e50;
+    margin-bottom: 1rem;
+    border-bottom: 2px solid #3498db;
+    padding-bottom: 0.5rem;
+}
+
+.about-section p {
+    line-height: 1.6;
+    color: #555;
+}
+
+.about-section ul {
+    list-style: none;
+    padding: 0;
+}
+
+.about-section ul li {
+    padding: 0.5rem 0;
+    border-bottom: 1px solid #eee;
+}
+
+.about-section ul li:last-child {
+    border-bottom: none;
+}
+
+.about-section ul li strong {
+    color: #2c3e50;
+}
+</style>
+{% endblock %}

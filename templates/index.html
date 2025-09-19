@@ -1,0 +1,88 @@
+{% extends "base.html" %}
+
+{% block content %}
+<!-- Hero Section -->
+<section class="hero-section bg-primary text-white py-5 mb-4">
+    <div class="container text-center">
+        <h1 class="hero-title fw-bold">Bienvenido a MC Empresa</h1>
+        <p class="hero-subtitle lead">Sistema de gestión integral para tu negocio</p>
+    </div>
+</section>
+
+<!-- Features Grid -->
+<div class="row g-4 mb-5">
+    <div class="col-md-4">
+        <div class="card feature-card h-100 text-center">
+            <div class="card-body">
+                <div class="feature-icon">
+                    <i class="bi bi-box"></i>
+                </div>
+                <h3 class="card-title h5">Gestión de Productos</h3>
+                <p class="card-text">Administra tu catálogo de productos de manera eficiente con nuestro sistema completo de CRUD</p>
+                <a href="{{ url_for('productos') }}" class="btn btn-primary mt-3">
+                    <i class="bi bi-box me-1"></i>Ver Productos
+                </a>
+            </div>
+        </div>
+    </div>
+    
+    <div class="col-md-4">
+        <div class="card feature-card h-100 text-center">
+            <div class="card-body">
+                <div class="feature-icon">
+                    <i class="bi bi-clipboard-data"></i>
+                </div>
+                <h3 class="card-title h5">Control de Inventario</h3>
+                <p class="card-text">Mantén un control preciso de tu stock con registro de entradas y salidas</p>
+                <a href="{{ url_for('inventario') }}" class="btn btn-primary mt-3">
+                    <i class="bi bi-clipboard-data me-1"></i>Ver Inventario
+                </a>
+            </div>
+        </div>
+    </div>
+    
+    <div class="col-md-4">
+        <div class="card feature-card h-100 text-center">
+            <div class="card-body">
+                <div class="feature-icon">
+                    <i class="bi bi-people"></i>
+                </div>
+                <h3 class="card-title h5">Gestión de Clientes</h3>
+                <p class="card-text">Administra la información de tus clientes y mantén tu base de datos organizada</p>
+                <a href="{{ url_for('clientes') }}" class="btn btn-primary mt-3">
+                    <i class="bi bi-people me-1"></i>Ver Clientes
+                </a>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Statistics -->
+<div class="card shadow">
+    <div class="card-header bg-primary text-white">
+        <h4 class="card-title mb-0"><i class="bi bi-bar-chart me-2"></i>Estadísticas Rápidas</h4>
+    </div>
+    <div class="card-body">
+        <div class="row text-center">
+            <div class="col-md-4">
+                <div class="stat-card">
+                    <h5 class="text-muted">Total Productos</h5>
+                    <h2 class="text-primary fw-bold">{{ total_productos }}</h2>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="stat-card">
+                    <h5 class="text-muted">Total Clientes</h5>
+                    <h2 class="text-primary fw-bold">{{ total_clientes }}</h2>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="stat-card">
+                    <h5 class="text-muted">Movimientos Hoy</h5>
+                    <h2 class="text-primary fw-bold">{{ movimientos_hoy }}</h2>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}
